@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-24
-version: "1.0"
+version: "1.1"
 license:
   - CC-BY-4.0
   - MIT
@@ -21,3 +21,14 @@ preferred-citation:
       affiliation: Quantavane
   year: 2026
   url: "https://github.com/arhancanli/quantavane-symmetric-entropy-inequalities"
+references:
+  - type: article
+    title: "Covariant holographic entropy inequalities for vacuum rotating wormholes in 2+1 dimensions"
+    authors:
+      - family-names: Mishra
+        given-names: Ansh
+      - family-names: Senthilkumar
+        given-names: Aryan
+    year: 2026
+    url: "https://github.com/anshM123/MAJOR"
+    notes: "First for rotational symmetry in four bulk dimensions, strips, and small perturbations near a common slice, 28 November 2026."
