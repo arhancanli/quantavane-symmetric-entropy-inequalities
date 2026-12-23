@@ -1,0 +1,25 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh requires exactly one RESULT line in the whole output of a program, the line "RESULT ALL CHECKS PASSED",
+# and stops if the program ends with an error or if the word FAILED occurs. The program contains three controls: wrong
+# statements that it has to reject. If a control is not rejected, the word FAILED is printed.
+jobs:
+  chords:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Weights, graph of cells and cyclic inequalities in exact arithmetic, with three controls
+        run: ./run_and_check.sh python3 chords_exact.py

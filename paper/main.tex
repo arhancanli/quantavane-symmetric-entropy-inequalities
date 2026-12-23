@@ -1,0 +1,266 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.2cm,top=1.9cm,bottom=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url,tikz}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\R}{\mathbb R}\newcommand{\eps}{\varepsilon}\newcommand{\bS}{\overline{\Sigma}}\newcommand{\intD}{\operatorname{int}\Delta}
+\newcommand{\Min}{\operatorname{Min}}\newcommand{\sd}{\mathbin{\triangle}}\newcommand{\half}{\tfrac12}
+\emergencystretch=1.5em
+\title{\vspace{-8mm}Holographic entropy inequalities for time-dependent states\\with symmetric regions}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Entropies given by the Hubeny--Rangamani--Takayanagi formula obey strong subadditivity and monogamy in every dimension (Wall). If the bulk has $2+1$ dimensions and is simply connected, they obey all static holographic inequalities that are provable by contraction maps (Czech and Dong). We note that the argument of Czech and Dong uses only the cyclic order of the entangling points. It therefore applies in any dimension to regions bounded by orbits of a symmetry group, if these orbits have codimension one in the boundary time slice and the quotient of a bulk time slice is a disc. Examples are latitude bands about an axis in a collapsing or rotating spacetime. For these regions all static inequalities follow from strong subadditivity, at every time, and the entropies are the minimum cuts of one planar graph. We also show that near a configuration with finitely many extremal surfaces, all of least area on one time slice, all static inequalities persist under small perturbations that respect the null curvature condition, at phase transitions too. This second result is conditional: it assumes that the surfaces, and their property of having least area on a slice, deform regularly, also at the conformal boundary. The inputs are Wall's theorems, with his assumption that stable maximin surfaces exist and with the usual regularity of extremal surfaces. Nothing is proved here for general regions in bulk dimension four or higher.
+\end{abstract}
+
+\section{Introduction}
+\subsection{The question, and what is known}
+In a static holographic spacetime the entropy of a boundary region is, to leading order, the area of a minimal surface (Ryu and Takayanagi, RT) \cite{RT}. These entropies obey strong subadditivity \cite{HT}, monogamy of mutual information \cite{HHM} and infinitely many further linear inequalities, which are exactly the inequalities obeyed by minimum cuts of weighted graphs \cite{BNOSSW}. We call them \emph{static inequalities}. In a time-dependent spacetime the entropy is the area of an extremal surface (Hubeny, Rangamani and Takayanagi, HRT) \cite{HRT}. Whether the HRT entropies obey all static inequalities is an open problem; see the review \cite{GH}.
+
+The following is known. All credit for the tools of this paper goes to these works.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item Wall \cite{W} proved strong subadditivity and monogamy for HRT entropies in every dimension, by his maximin construction. As it stands, this construction gives no further inequality for up to five regions \cite{RW}.
+\item Czech and Dong \cite{CD} proved, for bulk dimension $D=3$ and simply connected bulk, every static inequality that has a contraction map. All facets of the static cone that are known today have one; for the general case see \cite{GHHS}. They write the difference of the two sides as a sum of conditional mutual informations of neighbouring intervals. Our Theorem~\ref{A} is their method, applied to a quotient.
+\item Grado-White, Grimaldi, Headrick and Hubeny \cite{GGHH1} treated two boundaries of genus zero in $D=3$, and studied HRT surfaces invariant under finite symmetry groups. For other three-dimensional wormholes see \cite{C}. Minimax surfaces are studied in \cite{GGHH2}. Zhao \cite{Z} constructs a graph model in general dimension under a condition on every pair of HRT surfaces, namely that what he calls their exposed region is not empty. We use neither, and we have not examined his condition for symmetric regions.
+\item For large regions at late times the static inequalities hold at leading order in every dimension (Bao and Mezei \cite{BM}). Numerical tests in $D=3$ are in \cite{Cag,E,GGHH1}.
+\item Grimaldi, Headrick and Hubeny \cite{GHH} pointed out that an inequality that is saturated because the same surfaces stand on both sides is robust under small perturbations. They mention phase transitions as a possible exception. Theorem~\ref{B} and Proposition~\ref{H1} answer this point under stated hypotheses.
+\end{itemize}
+
+\subsection{Results}
+Let $K$ be a compact connected Lie group of isometries of the bulk that maps a boundary time slice $C$ to itself. A \emph{symmetric region} is a finite union of closed parts of $C$ bounded by $K$-orbits of codimension one in $C$. The exact conditions (K1), (K2) and the facts (W1) to (W3) taken from Wall's paper are in Section~\ref{set}. The main condition says that the quotient of a time slice by $K$ is a disc.
+
+\begin{theorem}\label{A} Let $M$ be an asymptotically AdS spacetime of dimension $D\ge3$ with a symmetry group $K$ as in {\rm(K1), (K2)}, and suppose that {\rm(W1), (W2), (W3)} hold for its symmetric regions. By Wall's theorems this is so if $M$ is AdS-hyperbolic, obeys the null curvature condition $R_{ab}k^ak^b\ge0$ and his generic condition, if stable maximin surfaces exist, and if the HRT surfaces are regular as stated in {\rm(W3)}. Then for any disjoint symmetric regions $A_1,\dots,A_N\subset C$ there is one finite planar graph with nonnegative weights whose minimum cuts are the HRT entropies of all unions of the $A_i$. In particular these entropies obey every static inequality.\end{theorem}
+
+The main examples are latitude bands and polar caps about one axis (Section~\ref{ex}): in any spacetime with this rotational symmetry, for example Vaidya collapse, at any time and with any strength of the time dependence; for $D=4$ in axisymmetric spacetimes whose time slices are balls, including rotating ones; and on both sides of a two-sided black hole with infalling shells or shock waves whose source lies on the axis.
+
+Czech and Dong wrote that their proof ``is unlikely to extend to higher-dimensional cases in its current form'', since it rests on the order of intervals on a circle or line \cite[Section~7]{CD}. For symmetric regions this order exists in every dimension. The symmetry axis enters as an additional end point. This is the only new idea in Theorem~\ref{A}; the theorem is a corollary of their method and of Wall's theorems.
+
+The second result, Theorem~\ref{B}, needs no symmetry. It concerns small perturbations. It is conditional: that the surfaces deform regularly, in the interior and at the conformal boundary, is a hypothesis, stated as (D1) to (D3), which we do not prove.
+
+\paragraph{Search for earlier work.} On 23 December 2026 we searched the papers that cite \cite{CD,GHH}, the recent papers that cite \cite{W}, the titles in the hep-th lists of October to December 2026, and by keywords INSPIRE, DataCite, Zenodo, HAL, OSF, GitHub and the preprint server Hexagon. MathOverflow was not searched. We found no earlier statement of Theorem~\ref{A} for $D\ge4$ and no proof of a statement like Theorem~\ref{B}. We may have missed something, and we would be grateful for references.
+
+\subsection{Why it is true}
+An extremal surface that is invariant under $K$ is an arc in the disc $\Delta=\Sigma/K$. Its ends are entangling orbits or points of the axis. So the extremal surface of any union of bands is a set of arcs, that is, a way to join points on a circle. Which arcs occur is decided by comparing the entropies of single intervals. Strong subadditivity for these intervals says precisely that a crossing pair of arcs is never shorter than the uncrossed pair, and that the lengths are those of chords in a flat drawing of the disc, crossed by weighted test lines. The drawing is the graph. It does not matter that the extremal surfaces themselves lie on no common time slice.
+
+What does the work is strong subadditivity, and through Wall's proof the null curvature condition. The argument stops when two regions have different axes: then the invariant surfaces of one are not invariant for the other, and the problem is no longer about points on a circle.
+
+\subsection{Limits}
+There is no statement here about general regions in dimension $D\ge4$, for example about caps with two different axes. The existence of stable maximin surfaces, which Wall assumes, is assumed here too. Everything is at leading order in Newton's constant. Theorem~\ref{B} gives no size for the allowed perturbation.
+
+\section{Setting and facts used}\label{set}
+\paragraph{Spacetime and entropy.} $M$ is an AdS-hyperbolic spacetime \cite{W} of dimension $D$ with conformal boundary $\partial M$, and $C\subset\partial M$ a compact spacelike boundary time slice; it may have several components. A \emph{slice} is a Cauchy slice $\Sigma$ of $M$ that ends on $C$. We suppose that $\bS=\Sigma\cup C$ is a compact connected manifold with boundary $C$. For a region $R\subset C$, a surface $e$ of codimension two is \emph{homologous to $R$} if it lies on some slice $\Sigma$ and there is a region $r\subset\bS$ with $r\cap C=R$ and frontier $e$ in $\Sigma$. $S(R)$ is the least area of an extremal surface homologous to $R$. We put $4G=1$. A surface that attains $S(R)$ is an \emph{HRT surface} of $R$. The frontier of $r$ is also the frontier of the complement, so $S(R)=S(C\setminus R)$, and $S(\emptyset)=0$.
+
+\paragraph{Cutoffs.} Areas of surfaces that end on $\partial M$ diverge. The divergent part is local at the entangling surface \cite{GW}, so for each component $P$ of an entangling surface there is a term $a_P(\zeta)$, depending on the cutoff $\zeta$ but not on the extremal surface, such that area minus $\sum_Pa_P(\zeta)$ has a finite limit as $\zeta\to0$. We take this limit, add one constant $t$ for each $P$, and call the result the area $|e|$. Areas are then finite, and additive over connected components. We consider finitely many regions and take $t$ large. ``The inequality holds for all large $t$'' has the usual meaning: the divergent terms do not violate the inequality, and if they cancel, it holds for the finite parts. The cutoff is chosen invariant under $K$.
+
+\paragraph{Symmetry.} We make two assumptions.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item[(K1)] $K$ is a compact connected Lie group. It acts by isometries of $M$ that extend smoothly to $\partial M$, and it maps $C$ to itself.
+\item[(K2)] The quotient $\Delta=\bS/K$ is a closed disc. The orbits over its interior and over the interior of $C/K$ are all of one type and have dimension $D-3$. The edge of $\Delta$ is the union of $C/K$, which is the whole edge or a finite union of closed arcs, and of the \emph{axis}, the closure of the rest. The orbits over the axis have dimension at most $D-4$.
+\end{itemize}
+$K$ preserves the time orientation, since it is connected. Hence there is a $K$-invariant future directed timelike vector field $T$, smooth up to $\partial M$ and tangent to it: average any such field over $K$. Each maximal integral curve of $T$ meets each $\bS$ exactly once. Let $\pi:M\cup\partial M\to\bS$ be the projection along these curves. As $K$ maps integral curves to integral curves, $\bar k=\pi\circ k$ defines a continuous action of $K$ on every $\bS$, whether or not $\bS$ is an invariant set. This is the action meant in (K2), and $\Delta$ is the same for all slices.
+
+An \emph{entangling orbit} is an orbit of $K$ in $C$ over a point of the interior of $C/K$. A \emph{symmetric region} is the preimage in $C$ of a finite union of closed arcs of $C/K$ whose ends are entangling orbits or ends of $C/K$. For $D=3$ and trivial $K$ the axis is empty, and symmetric regions are finite unions of intervals.
+
+\paragraph{Facts from the maximin construction.} For symmetric regions we use the following.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item[(W1)] Every region has an HRT surface.
+\item[(W2)] Strong subadditivity: $S(AB)+S(BC)\ge S(ABC)+S(B)$ for disjoint $A,B,C$, where any of them may be empty and $AB$ means $A\cup B$.
+\item[(W3)] If $R_1,\dots,R_n$ are pairwise nested or disjoint ($n=1$ is allowed), then all their HRT surfaces lie on one slice. Each HRT surface $m$ of $R_i$ has finitely many components, and $\overline m$ is a compact embedded surface, smooth in the interior and $C^1$ up to its boundary $\partial R_i$. Two components of these HRT surfaces are equal or disjoint.
+\end{itemize}
+Except for the regularity in (W3), this is proved by Wall in \cite[Theorems 15, 17, 18 and Corollaries 17(c), (d), (g), (h)]{W}. (He states (h) for disjoint regions; the proof uses only that the surfaces of each pair do not cross, his step 17(b), and this holds for nested pairs as well. For two HRT surfaces of one region see also \cite[Corollary~B.4]{GGHH1}.) The regularity, that is, finitely many components, smooth in the interior and $C^1$ up to the boundary, is a usual assumption, which we add. For $D\ge9$ surfaces of least area can have singular points, and such cases are excluded. Wall says that his proofs are not meant to be watertight by the standard of mathematics \cite[Section~1]{W}. His hypotheses are: $M$ is AdS-hyperbolic; the null curvature condition; a generic condition, that every null geodesic meets curvature or shear that focuses it; and the existence of stable maximin surfaces, which he proves only in part \cite[Section~3.5]{W}. Existence for charged and rotating black holes, and for slices with a fixed boundary slice $C$ as here, is studied in \cite{MWW}. The generic condition can fail where the spacetime is exactly vacuum AdS, for example before a shell falls in. Then the results are understood as limits. For Theorem~\ref{A} such a limit is harmless: let $M$ be a limit of spacetimes with the same symmetry in which (W1) to (W3) hold, and suppose that the finitely many entropies $S(J)$ converge. Then \eqref{pos} and the formula of Lemma~\ref{chords} hold in the limit, and the proof of Theorem~\ref{A} needs nothing else. We use (W1) to (W3) as hypotheses, and nothing else about $M$, in the proof of Theorem~\ref{A}.
+
+\section{Symmetric regions}
+\subsection{Invariant surfaces are arcs}
+For finite symmetry groups the existence of an invariant HRT surface is Corollary~B.3 of \cite{GGHH1}. For connected groups more is true.
+\begin{lemma}\label{inv} Every component of every HRT surface of a symmetric region is $K$-invariant.\end{lemma}
+\begin{proof} Let $R$ be the region, $\Sigma$ the slice of (W3) for $R$, and $c$ a component of an HRT surface $m$ of $R$. We may take $R\ne\emptyset,C$. For $k\in K$ the surface $km$ is an HRT surface of $kR=R$. So $km\subset\Sigma$ and $kc=\bar kc$, and by (W3) $kc$ is equal to $c$ or disjoint from it. The set $N=\{k:kc=c\}$ is a closed subgroup. Suppose $N\ne K$. As $K$ is connected, there is a one-parameter subgroup $g_s$ of $K$ that is not contained in $N$. Then $\{s:g_s\in N\}$ is a proper closed subgroup of $\R$, so it is discrete, and for some $\delta>0$ no $g_s$ with $0<|s|<2\delta$ is in $N$. So the surfaces $g_sc$, $|s|<\delta$, are pairwise disjoint. Hence
+\[c\times(-\delta,\delta)\to\Sigma,\qquad(x,s)\mapsto \bar g_sx,\]
+is continuous and injective. Both sides are manifolds of dimension $D-1$, so by invariance of domain the image is open. It contains $c$. Therefore $U=\bigcup_{k\in K}kc$ is open in $\Sigma$. On the other hand $U\cup\partial R$ is compact, being the union of $\partial R$ and the image of the compact set $K\times\overline c$; so $U$ is closed in $\Sigma$. As $\Sigma$ is connected, $U=\Sigma$. Then the closure of $\Sigma$ in $\bS$ is contained in $\Sigma\cup\partial R$. But this closure is $\bS$, which contains $C\setminus\partial R\ne\emptyset$. Contradiction.\end{proof}
+
+\begin{lemma}\label{arc} Let $c$ be a component of an HRT surface of a symmetric region. Its image $\gamma=\overline c/K$ in $\Delta$ is a simple closed curve in $\intD$ or a simple arc with interior in $\intD$. Each end of an arc is a point of the axis or an entangling orbit.\end{lemma}
+\begin{proof} The part of $\bS$ over the axis has dimension at most $D-3$, and $c$ has dimension $D-2$. So the part of $c$ over $\intD$ is dense in $c$, and over $\intD$ all orbits are of one type and of codimension one in $c$; there $c/K$ is a one-dimensional manifold without boundary, embedded in $\intD$. Let $p\in c$ lie over the axis. By the slice theorem a neighbourhood of the orbit of $p$ in $c$ is a bundle over this orbit whose fibre is a ball in a linear representation of the stabiliser of $p$. The fibre has dimension at least two, and the stabiliser acts on it with orbits of codimension one, which are spheres. So near $p$ the quotient $c/K$ is a half-open interval that ends at $p$. Finally $\overline c$ is a manifold with boundary near each entangling orbit that it reaches, by (W3). So $\gamma$ is a compact connected one-dimensional manifold, with ends as stated.\end{proof}
+
+\subsection{Chords}\label{ch}
+Shrink each connected part of the axis to one point $X_j$. The edge of $\Delta$ becomes a circle. Let $V$ be the set of the points $X_j$ and of the entangling orbits of all the regions considered; denote its elements in cyclic order by $P_1,\dots,P_n$. The case $n\le1$ is trivial. The $n$ arcs of the circle between neighbours are the \emph{elementary intervals} $I_a=(P_a,P_{a+1})$; to each belongs a symmetric region, again denoted by $I_a$, and $I_1\cup\dots\cup I_n=C$. For $P\ne Q$ in $V$ let $I(P,Q)$ be the union of the elementary intervals from $P$ to $Q$, and
+\[L(P,Q)=S(I(P,Q))=S(I(Q,P)),\qquad L(P,P)=0.\]
+For a union $J$ of elementary intervals let $\partial J\subset V$ be the set of points at which exactly one of the two neighbouring intervals belongs to $J$. A \emph{chord set} for $J$ is a finite list $F$ of pairs $\{P,Q\}$, $P\neq Q$, such that a point of $V$ is contained in an odd number of the pairs if and only if it is in $\partial J$.
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[scale=1.25]
+\draw[dashed,thick] (0,-1.3)--(0,1.3); \draw[thick] (0,1.3) arc (90:-90:1.3);
+\foreach \t/\n in {62/1,30/2,-8/3,-50/4}{\fill (\t:1.3) circle (1pt); \node at (\t:1.55) {$P_{\n}$};}
+\draw[blue!70!black] (62:1.3) .. controls (0.45,0.85) and (0.3,0.6) .. (0,0.6);
+\draw[blue!70!black] (30:1.3) .. controls (0.55,0.25) and (0.55,0.05) .. (-8:1.3);
+\draw[blue!70!black] (-50:1.3) .. controls (0.6,-0.72) and (0.3,-0.6) .. (0,-0.6);
+\node at (-0.35,0) {\small axis}; \node at (0.7,-2.05) {\small $\Delta=\Sigma/K$};
+\begin{scope}[xshift=5cm]
+\draw[thick] (0,0) circle (1.3);
+\fill (180:1.3) circle (1.4pt); \node at (180:1.55) {$X$};
+\foreach \t/\n in {100/1,45/2,-15/3,-85/4}{\fill (\t:1.3) circle (1pt); \node at (\t:1.55) {$P_{\n}$};}
+\draw[blue!70!black] (180:1.3)--(100:1.3) (45:1.3)--(-15:1.3) (-85:1.3)--(180:1.3);
+\draw[gray,densely dotted] (180:1.3)--(45:1.3) (180:1.3)--(-15:1.3) (100:1.3)--(45:1.3) (100:1.3)--(-15:1.3) (100:1.3)--(-85:1.3) (45:1.3)--(-85:1.3) (-15:1.3)--(-85:1.3);
+\node at (0,-2.05) {\small the axis shrunk to a point $X$};
+\end{scope}
+\end{tikzpicture}
+\caption{Left: the quotient of a ball by the rotations about an axis is a half disc. Two bands, $(P_1,P_2)$ and $(P_3,P_4)$, and one possible form of the HRT surface of their union: two discs that meet the axis and one annulus. Right: the same as a set of chords with end points in $V=\{X,P_1,\dots,P_4\}$. All chords together (dotted) cut the disc into the cells of the graph.}\label{fig}
+\end{figure}
+
+\begin{lemma}\label{chords} $S(J)=\min_F\sum_{\{P,Q\}\in F}L(P,Q)$, where $F$ runs over the chord sets for $J$.\end{lemma}
+\begin{proof} \emph{$\ge$.} Let $m$ be an HRT surface of $J$ and $r\subset\bS$ a region with $r\cap C=J$ and frontier $m$. The components of $m$ are described by Lemma~\ref{arc}. If the image $\gamma$ of a component $c$ is a closed curve, it bounds a disc in $\intD$. If it is an arc with both ends on the same connected part of the axis, then $\gamma$ and this part of the axis enclose a disc in $\Delta$ that does not meet $C/K$. In both cases $c$ alone is the frontier of a region that contains no part of $C$. Then $m\setminus c$ would be extremal, homologous to $J$ and of smaller area, which is impossible. Two ends at the same entangling orbit are excluded since $\overline m$ is embedded with boundary $\partial J$. So every component $c$ of $m$ gives an arc between two different points $P,Q$ of $V$.
+
+The arc $\gamma$ cuts $\Delta$ into two parts, and one of them meets $C$ in $I(P,Q)$, up to orbits. So $c$ is homologous to $I(P,Q)$. It is extremal and lies on a slice. By the definition of $S$ we have $|c|\ge L(P,Q)$. The pairs $\{P,Q\}$ form a chord set for $J$: if one goes from one side of a point of $V$ to the other, close to the edge of $\Delta$, one crosses the frontier of $r$ once for each arc that ends there. So $S(J)=\sum_c|c|\ge\sum L(P,Q)$.
+
+\emph{$\le$.} Let $F$ be a chord set for $J$. The symmetric difference of the sets $I(P,Q)$, $\{P,Q\}\in F$, has the same end points as $J$, so it is $J$ or $C\setminus J$. It is therefore enough to show $S(J\sd J')\le S(J)+S(J')$. Put $A=J\setminus J'$, $B=J\cap J'$, $A'=J'\setminus J$, $E=C\setminus(J\cup J')$. By (W2) and $S(R)=S(C\setminus R)$,
+\[S(J)+S(J')=S(AB)+S(AE)\ge S(A)+S(ABE)=S(A)+S(A')\ge S(AA')=S(J\sd J').\qedhere\]
+\end{proof}
+
+\subsection{The weights}
+For two elementary intervals $I_a\ne I_b$ let
+\begin{equation}\label{w}w_{ab}=\half\bigl[L(P_a,P_b)+L(P_{a+1},P_{b+1})-L(P_a,P_{b+1})-L(P_{a+1},P_b)\bigr]=w_{ba}.\end{equation}
+Let $B$ be the union of the intervals between $I_a$ and $I_b$ on one side; it may be empty. The bracket is $S(I_aB)+S(BI_b)-S(I_aBI_b)-S(B)$, the conditional mutual information $I(I_a:I_b\,|\,B)$. By (W2)
+\begin{equation}\label{pos}w_{ab}\ge0.\end{equation}
+\begin{lemma}\label{tel} $L(P,Q)=\sum w_{ab}$, where the sum runs over the pairs $\{a,b\}$ such that $I_a\subset I(P,Q)$ and $I_b\not\subset I(P,Q)$. This holds for every symmetric function $L$ on $V\times V$ that vanishes on the diagonal, with $w$ defined by \eqref{w}.\end{lemma}
+\begin{proof} Let $L'(P,Q)$ be the sum. For a function $\kappa(J)=\sum_{I_a\subset J,\,I_b\not\subset J}w_{ab}$ one has $\kappa(I_aB)+\kappa(BI_b)-\kappa(I_aBI_b)-\kappa(B)=2w_{ab}$. So $L$ and $L'$ have the same weights \eqref{w}, and $d=L-L'$ is symmetric, vanishes on the diagonal, and has all weights zero. Write $d(a,b)$ for $d(P_a,P_b)$. For $1\le a<b<n$ we get $d(a,b)-d(a+1,b)=d(a,b+1)-d(a+1,b+1)$. So for fixed $a<n$ the number $g_a=d(a,b)-d(a+1,b)$ does not depend on $b\in\{a+1,\dots,n\}$, and $g_a=d(a,a+1)$. The weight of $I_a$ and $I_n$ is zero too: $d(a,n)+d(a+1,1)=d(a,1)+d(a+1,n)$, that is, $g_a=d(1,a)-d(1,a+1)$. As $d(1,a)=g_1+\dots+g_{a-1}$, this says $g_a=-g_a$. So $g_a=0$ for all $a<n$, and $d=0$.\end{proof}
+Functions $L$ of this form with $w\ge0$ are known in combinatorics as Kalmanson metrics or circular decomposable metrics \cite{BD,CFT,CF}.
+
+\subsection{The graph}
+\begin{proposition}\label{graph} Let $L$ be a symmetric function on $V\times V$ that vanishes on the diagonal and has all weights \eqref{w} nonnegative, and let $S(J)=\min_F\sum_FL$ as in Lemma~{\rm\ref{chords}}. Then there is a finite planar graph with nonnegative edge weights and one terminal for each elementary interval, such that for every $J$ the number $S(J)$ is the least weight of a cut that separates the terminals of $J$ from the other terminals.\end{proposition}
+\begin{proof} Put $V$ on the boundary circle of a round disc and draw all straight chords $P_aP_b$. For each pair $a\ne b$ with $w_{ab}>0$ draw one straight \emph{test line} $\ell_{ab}$ from a point of the open arc $I_a$ to a point of the open arc $I_b$. Choose these points such that no test line passes through a point where two chords meet. The vertices of the graph are the cells into which the chords cut the disc. Two cells with a common side are joined by an edge, whose weight is the sum of the $w_{ab}$ over the test lines that cross this side. The terminal of $I_a$ is the cell at the open arc $I_a$. The graph is planar, since it is dual to a drawing in the disc.
+
+A straight test line $\ell_{ab}$ crosses the chord $PQ$ once if $P$ and $Q$ separate $I_a$ from $I_b$, and not at all otherwise. So by Lemma~\ref{tel} the total weight of the sides on the chord $PQ$ is $L(P,Q)$.
+
+\emph{Least cut $\le S(J)$.} Let $F$ be a chord set for $J$. Cross the disc from $I_a$ to $I_b$ along any generic path: the number of chords of $F$ crossed is odd if and only if exactly one of $I_a,I_b$ is in $J$. So there is a set $U$ of cells that contains exactly the terminals of $J$ among all terminals, such that two neighbouring cells are separated by $U$ if and only if their common side lies on an odd number of chords of $F$. The weight of this cut is at most $\sum_FL$.
+
+\emph{Least cut $\ge S(J)$.} Let $U$ be a set of cells that contains the terminals of $J$ and no other terminals. The union of the sides between $U$ and its complement is a graph drawn in the disc. All its degrees at interior vertices are even, and the degree at $P\in V$ is odd if and only if $P\in\partial J$. So it splits into closed curves and paths without common sides whose ends form a chord set $F$ for $J$. If $P,Q$ separate $I_a$ from $I_b$, then a path from $P$ to $Q$ separates $I_a$ from $I_b$ in the disc and is crossed by $\ell_{ab}$. So the path has weight at least $L(P,Q)$ by Lemma~\ref{tel}, and the weight of the cut is at least $\sum_FL\ge S(J)$.\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{A}] Let $V$ contain the ends of all $A_i$. Every union of the $A_i$ is a union $J$ of elementary intervals. By Lemma~\ref{chords} and \eqref{pos} the hypotheses of Proposition~\ref{graph} hold, and the graph has the entropies as minimum cuts. Minimum cuts of weighted graphs obey all static inequalities \cite{BNOSSW}.\end{proof}
+
+So for symmetric regions the entropies of the intervals $I(P,Q)$ determine all others, and strong subadditivity for them implies every static inequality.
+
+\section{Examples}\label{ex}
+In each example (K1) and (K2) hold by inspection. Facts (W1) to (W3) are assumed, as in Section~\ref{set}; we do not prove for any of these spacetimes that stable maximin surfaces exist.
+
+\paragraph{(a) Three dimensions.} $D=3$, $K$ trivial, simply connected slices: finite unions of intervals. For inequalities with a contraction map this is the result of Czech and Dong \cite{CD}. The graph above needs no contraction map and gives all static inequalities at once.
+
+\paragraph{(b) Rotational symmetry about an axis, one boundary.} Let $D\ge4$ and let $\bS$ be a ball with $C=S^{D-2}$, on which $K=SO(D-2)$ acts by rotations that fix an axis. The orbits in $C$ are the spheres of constant latitude, of dimension $D-3$, and the two poles. $\Delta$ is a half disc with one axis arc (Figure~\ref{fig}). Symmetric regions are unions of latitude bands and polar caps. $C$ need not be a surface of constant time; the boundary time may depend on the latitude.
+
+\emph{Collapse.} In a spherically symmetric spacetime every axis is allowed. An example is the Vaidya metric
+\[ds^2=-\Bigl(1+r^2-\frac{\mu(v)}{r^{D-3}}\Bigr)dv^2+2\,dv\,dr+r^2d\Omega_{D-2}^2,\]
+with $\mu=0$ at early times, in the cases where it is AdS-hyperbolic. It obeys the null curvature condition if and only if $\mu'(v)\ge0$. Theorem~\ref{A} applies while the mass is falling in, for bands of any number and any size, however fast $\mu$ changes.
+
+\emph{Rotation.} For $D=4$ we have $K=SO(2)$, and (K1), (K2) ask only for axial symmetry. So collapsing and rotating matter, and axisymmetric gravitational waves, are included. The metric need not have a reflection symmetry that reverses the rotation.
+
+\paragraph{(c) Two-sided black holes and shock waves.} Let $\Sigma\cong S^{D-2}\times\R$ with two boundaries, $D\geq4$, and $K=SO(D-2)$ as in (b). Then $\Delta$ is a disc whose edge consists of two boundary arcs and two axis arcs, one for each pole. The parties are bands and caps on both sides, about the same axis. The extremal surface at the horizon is the arc between the two axis points $X_1,X_2$, and $L(X_1,X_2)$ is the entropy of one side. Matter may fall in from one or both sides, as in the shock wave geometries of Shenker and Stanford \cite{SS}, with shells of finite thickness; thin shells are limits. The shells need not be spherical: a localized shock wave \cite{RSS} sent in from a pole is symmetric about the axis through this pole. For $D=4$ rotating two-sided black holes are included, in the domain of dependence of a slice that joins the two boundaries.
+
+\paragraph{(d) Several ends on one axis.} Let $D\ge4$, and let $\bS$ be a ball from which finitely many smaller balls with centres on the axis are removed, each boundary sphere being an asymptotic boundary. $\Delta$ is again a disc, with one boundary arc for each boundary and equally many axis arcs.
+
+\paragraph{(e) Other groups.} Let $K=SO(p)\times SO(q)$ act on the ball in $\R^p\times\R^q$ with $p,q\ge2$, $p+q=D-1$. $\Delta$ is a quarter disc, and the axis is connected and has a corner. Symmetric regions are bounded by products $S^{p-1}\times S^{q-1}$. Another case is a boundary torus $C=T^{D-2}$ whose interior is $T^{D-3}$ times a disc, as in the AdS soliton, with $K=T^{D-3}$ acting on the first factor. There is no axis. Symmetric regions are strips, and the metric may depend on time and on the coordinates of the disc.
+
+If the quotient is an annulus, as for strips on both sides of a black hole with toroidal horizon, Theorem~\ref{A} does not apply; for $D=3$ this situation is treated in \cite{GGHH1}.
+
+\begin{remark} The usual proofs for static states need all extremal surfaces on one slice. In these examples there is none in general. Let $I(P_1,P_3)$ and $I(P_2,P_4)$ have connected HRT surfaces $a$ and $b$, with $P_1,P_2,P_3,P_4$ in cyclic order. If one slice contained both, then two arcs in the disc $\Delta$ would join separated pairs of points, so $a$ and $b$ would intersect. If $a$ and $b$ do not intersect, which is the usual case for two curves in the $(2+1)$-dimensional quotient of a time-dependent spacetime, there is no such slice.\end{remark}
+
+\section{Small perturbations, without symmetry}
+In this section we fix disjoint regions $A_1,\dots,A_N$, with no symmetry assumed. The letter $J$ stands for a union of some of them. For a surface $m$ let $[m]$ be the formal sum of its connected components.
+
+\subsection{Statement}
+Let $M_0$ be a spacetime in which (W1) holds and the entropies obey all static inequalities, for example because all HRT surfaces are minimal on one slice, or by Theorem~\ref{A}. For each $J$ let $\Min(J)$ be the set of its HRT surfaces. We suppose that these sets are finite; they have more than one element at a phase transition. Let $\mathcal C$ be the finite set of all components of all these surfaces. We say that \emph{saturation is by cancellation} in $M_0$ if the following holds.
+\begin{itemize}
+\item[(H)] Let $\sum_l\alpha_lS(L_l)\ge\sum_r\beta_rS(R_r)$ be a static inequality, with $\alpha_l,\beta_r>0$, that is an equality in $M_0$. Then for every choice of $m_l\in\Min(L_l)$ there are probabilities $\lambda_r$ on the sets $\Min(R_r)$ with
+\[\sum_l\alpha_l[m_l]=\sum_r\beta_r\sum_{n\in\Min(R_r)}\lambda_r(n)\,[n].\]
+\end{itemize}
+Let $M_\eps$, $0\le\eps\le\eps_0$, be AdS-hyperbolic spacetimes on the same manifold with the same boundary slice $C$ and the same regions, which obey the null curvature condition and (W1). We call the family \emph{regular} if the following holds.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item[(D1)] Each $c\in\mathcal C$ belongs to a family $c_\eps$ of extremal surfaces of $M_\eps$ with the same boundary, with $c_0=c$ and $|c_\eps|\to|c|$ as $\eps\to0$. For $n=\bigcup c$ put $n_\eps=\bigcup c_\eps$.
+\item[(D2)] For each $J$ and $\eps$ there is a slice $\Sigma_{J,\eps}$ of $M_\eps$ that contains all $n_\eps$ with $n\in\Min(J)$, and they are homologous to $J$ on it.
+\item[(D3)] For small $\eps$ the least area on $\Sigma_{J,\eps}$ of a surface homologous to $J$ is $\min\{|n_\eps|:n\in\Min(J)\}$.
+\end{itemize}
+\begin{theorem}\label{B} Let $M_0$ be as above, with {\rm(H)}, and let $M_\eps$ be a regular family. Then for all sufficiently small $\eps$ the HRT entropies of $M_\eps$ are $S_\eps(J)=\min\{|n_\eps|:n\in\Min(J)\}$, and they obey all static inequalities for the parties $A_1,\dots,A_N$.\end{theorem}
+\begin{proof} We use the focusing lemma \cite[Theorem~3 and Corollary~6(e)]{W}: if $e$ is an extremal surface homologous to $J$ and $\Sigma$ is a slice, then the least area on $\Sigma$ of a surface homologous to $J$ is at most $|e|$. (The surface formed by the null geodesics that leave $e$ orthogonally on the side of $J$ meets $\Sigma$ in such a surface, and its area does not grow.) With $\Sigma=\Sigma_{J,\eps}$ and (D3) we get $\min|n_\eps|\le S_\eps(J)$. The converse holds since each $n_\eps$ is extremal and homologous to $J$ by (D1), (D2).
+
+The static inequalities for $N$ parties follow from a finite number of them \cite{BNOSSW}. By (D1) an inequality of this finite list that is strict in $M_0$ stays strict for small $\eps$. Suppose that it is an equality in $M_0$. Given $\eps$, choose $m_l\in\Min(L_l)$ with $|m_{l,\eps}|=S_\eps(L_l)$. Areas are additive over components, and $c_\eps$ depends only on $c$. So (H) gives
+\[\sum_l\alpha_lS_\eps(L_l)=\sum_l\alpha_l|m_{l,\eps}|=\sum_r\beta_r\sum_n\lambda_r(n)|n_\eps|\ge\sum_r\beta_r\min_n|n_\eps|=\sum_r\beta_rS_\eps(R_r).\qedhere\]
+\end{proof}
+
+\paragraph{On the hypotheses.} In the interior, (D1) to (D3) are what one expects if every $c\in\mathcal C$ is nondegenerate as an extremal surface of $M_0$ and as a minimal surface of a smooth spacelike slice $\Sigma_J$ on which exactly the elements of $\Min(J)$ have least area: (D1) by the implicit function theorem, (D2) since the components are disjoint and spacelike to each other, (D3) by compactness of area-minimizing hypersurfaces \cite{Si}. At the conformal boundary two steps are needed that we have not written out. First, two different elements of $\Min(J)$ touch each other at the entangling surface. They stay spacelike to each other there if the leading coefficient of their separation is positive, as in the Hopf lemma, and changes only a little. Second, area-minimizing surfaces of the perturbed slice must converge uniformly up to the boundary. We therefore keep (D1) to (D3) as hypotheses. The perturbation must in any case respect the null curvature condition everywhere, and its size is not controlled: $\eps_0$ depends on the regions.
+
+\subsection{When is saturation by cancellation?}
+\begin{proposition}\label{H1} Suppose that there is one smooth spacelike slice $\Sigma_0$ of $M_0$ such that for every $J$ the set $\Min(J)$ is finite and consists of the surfaces of least area on $\Sigma_0$ homologous to $J$. Then {\rm(H)} holds.\end{proposition}
+This covers states with a time reflection symmetry, with $\Sigma_0$ the fixed slice, if the least surfaces are finite in number and the null curvature condition and Wall's generic condition hold: by focusing, an extremal surface that does not lie on $\Sigma_0$ has a larger area than its image on $\Sigma_0$. In words: on a common slice an inequality can only be saturated because the same surfaces stand on both sides, up to averages over surfaces that are tied.
+\begin{proof} We use the graph of \cite{BNOSSW}. Let $\sum\alpha_lS(L_l)\ge\sum\beta_rS(R_r)$ be an equality in $M_0$, let $m_l\in\Min(L_l)$, and let $\rho_l\subset\Sigma_0$ be regions that belong to $L_l$ with frontier $m_l$. There are $p$ of them. For a string $\sigma\in\{0,1\}^p$ let $Z_\sigma$ be the set of points that lie in $\rho_l$ exactly for those $l$ with $\sigma_l=1$. The strings are the vertices of a graph $G$. The weight $W_{\sigma\tau}$ of an edge is the area of the common frontier of $Z_\sigma$ and $Z_\tau$, and $\mu_{\sigma\tau}$ denotes the area measure on this frontier. We keep the edges with $W_{\sigma\tau}>0$. The part $A_i$ of $C$ belongs to the vertex $\sigma$ with $\sigma_l=1$ if and only if $A_i\subset L_l$, and the complement of all $A_i$ to $\sigma=0$.
+
+A cut $U$ of $G$ for $J$, that is, a set of vertices that contains exactly the terminals of $J$, gives the region $\bigcup_{\sigma\in U}Z_\sigma$ and so a surface $\partial U$ homologous to $J$, with area measure $\sum_{\sigma\in U,\tau\notin U}\mu_{\sigma\tau}$. For weights $x$ on the edges let $x(U)$ be the weight of the cut, and $S^G_x(J)$ its least value. Then $S^G_W(J)\ge S(J)$, and $S^G_W(L_l)=S(L_l)$ because $m_l$ is such a surface. Minimum cuts obey static inequalities. So
+\[\sum\alpha_lS(L_l)=\sum\alpha_lS^G_W(L_l)\ge\sum\beta_rS^G_W(R_r)\ge\sum\beta_rS(R_r)=\sum\alpha_lS(L_l),\]
+and equality holds everywhere. In particular the set $\mathcal U_r$ of least cuts for $R_r$ with the weights $W$ consists of cuts $U$ with $\partial U\in\Min(R_r)$.
+
+Let $U_l$ be the cut that belongs to $m_l$, and let $y$ be any real vector on the edges. For small $s>0$ the weights $W+sy$ are positive. The inequality for minimum cuts gives $\sum\alpha_l(W+sy)(U_l)\ge\sum\beta_rS^G_{W+sy}(R_r)$, with equality at $s=0$. As there are finitely many cuts, for small $s$ the least cuts on the right are in $\mathcal U_r$. So
+\begin{equation}\label{sep}\sum_l\alpha_l\,y(U_l)\ \ge\ \sum_r\beta_r\min_{U\in\,\mathcal U_r}y(U)\qquad\text{for all }y.\end{equation}
+Regard cuts as $0$-$1$ vectors on the edges, and consider the compact convex set of all sums
+\[\sum_r\beta_r\sum_{U\in\,\mathcal U_r}\lambda_r(U)\,U\]
+with probabilities $\lambda_r$. If $\sum\alpha_lU_l$ were not in this set, some $y$ would separate it from the set, against \eqref{sep}. So it is in this set. Hence the two sides of (H), with $n=\partial U$, have the same area measure on $\Sigma_0$. Two different connected minimal hypersurfaces of $\Sigma_0$ meet in a set of area zero, by unique continuation. So the coefficients of each component agree.
+
+Near $C$ the weights are infinite, and the argument is meant as follows. Let $W^\zeta$ be the weights formed with the areas inside the cutoff $\zeta$. The total coefficient of $a_P(\zeta)$ in a static inequality is the value of the inequality on a Bell pair shared by the two parties on the two sides of $P$, so it is nonnegative. As the inequality is saturated for large $t$, the sum of these coefficients is zero, so each of them is zero. For small $\zeta$ and small $s\ge0$ the inequality for minimum cuts holds with the weights $W^\zeta+sy$, and we may subtract $a_P(\zeta)-t$ for each $P$ on both sides. For a cut $U$ for $J$ the number $W^\zeta(U)-\sum_{P\subset\partial J}(a_P(\zeta)-t)$ tends to the finite area of $\partial U$, or to $+\infty$ if $\partial U$ has superfluous sheets at the entangling surface. There are finitely many cuts, so all relations above hold in the limit $\zeta\to0$, with finite areas in place of the weights and with $\mathcal U_r$ the cuts of least finite area.\end{proof}
+
+The second case has strong time dependence and no common slice. Let $M_0$ and the regions be as in Theorem~\ref{A}. Consider the condition
+\begin{itemize}
+\item[(R)] If $S(J_1)+S(J_2)=S(J_1\cap J_2)+S(J_1\cup J_2)$ for two intervals $J_1,J_2$ as in Section~\ref{ch}, whose intersection and union are intervals or empty, then for all HRT surfaces $m_1,m_2$ of $J_1,J_2$ there are HRT surfaces $n_1,n_2$ of $J_1\cap J_2$, $J_1\cup J_2$ with $[m_1]+[m_2]=[n_1]+[n_2]$.
+\end{itemize}
+By \cite[Corollary~18(d)]{W} this is so under Wall's generic condition: in the case of equality $m_1$ and $m_2$ lie, uncrossed, on the slice on which the surfaces of $J_1\cap J_2$ and $J_1\cup J_2$ are minimal.
+\begin{proposition}\label{H2} Let $M_0$ be as in Theorem~{\rm\ref{A}}, with {\rm(R)}, and suppose that every union $J$ of elementary intervals has finitely many HRT surfaces. Then {\rm(H)} holds.\end{proposition}
+\begin{proof} Let $\mathcal C$ be the set of all components of the HRT surfaces of all $J$. Let $x=(x_c)$ be a vector of positive numbers close to $(|c|)_{c\in\mathcal C}$. Put $x(n)=\sum_{c\subset n}x_c$, $S_x(J)=\min_{n\in\Min(J)}x(n)$ and $L_x(P,Q)=S_x(I(P,Q))$. We show that for $x$ close to $(|c|)$ the function $S_x$ obeys all static inequalities.
+
+\emph{Weights.} Consider a weight \eqref{w} formed with $L_x$. If it is positive at $x=(|c|)$, it stays positive. If it is zero there, strong subadditivity is saturated for two intervals $J_1,J_2$. Take $m_i\in\Min(J_i)$ with $x(m_i)=S_x(J_i)$. By (R) $S_x(J_1)+S_x(J_2)=x(n_1)+x(n_2)\ge S_x(J_1\cap J_2)+S_x(J_1\cup J_2)$. So the weight is still nonnegative. By Proposition~\ref{graph} the function $S'_x(J)=\min_F\sum_FL_x$ obeys all static inequalities. It remains to show $S'_x=S_x$.
+
+\emph{$S'_x\le S_x$.} Let $n\in\Min(J)$ have the components $c_i$, which are arcs from $P_i$ to $Q_i$. In the chain $S(J)=\sum|c_i|\ge\sum L(P_i,Q_i)\ge S(J)$ equality holds, so $c_i$ is an HRT surface of $I(P_i,Q_i)$. Hence $x(n)=\sum x_{c_i}\ge\sum L_x(P_i,Q_i)\ge S'_x(J)$.
+
+\emph{$S'_x\ge S_x$.} As the weights are nonnegative, $L_x$ obeys the triangle inequality, so the minimum over $F$ is attained by a pairing of the points of $\partial J$. There are finitely many pairings. So for $x$ close to $(|c|)$ it is attained by a pairing $F$ with $\sum_FL=S(J)$. Take surfaces $m_e\in\Min(I(e))$, $e\in F$, with $x(m_e)=L_x(e)$. If two chords $P_1P_3$, $P_2P_4$ of $F$ cross, replace them by $P_2P_3$, $P_1P_4$. By (W2) the sum of $L$ does not grow, so it stays equal to $S(J)$, and (R) gives surfaces for the new chords with the same formal sum of components. The number of crossings decreases. At the end we have a pairing without crossings and surfaces $m'_e$ with $\sum[m'_e]=\sum[m_e]$. For each chord choose the side that does not contain a fixed elementary interval. These intervals are pairwise nested or disjoint. By (W3) all $m'_e$ lie on one slice, and their components are equal or disjoint. Let $n$ be the union of the components that occur an odd number of times in $\sum[m'_e]$. It is homologous to $J$ or its complement, extremal, and $|n|\le\sum|m'_e|=S(J)$. So $n\in\Min(J)$ and no component was cancelled. Hence $S_x(J)\le x(n)=\sum x(m'_e)=S'_x(J)$.
+
+\emph{Conclusion.} Let an inequality be an equality in $M_0$ and let $m_l\in\Min(L_l)$. For all $x$ close to $(|c|)$ we have $\sum\alpha_lx(m_l)\ge\sum\alpha_lS_x(L_l)\ge\sum\beta_r\min_nx(n)$, with equality at $x=(|c|)$, where all $n\in\Min(R_r)$ are tied. So $\sum\alpha_ly(m_l)\ge\sum\beta_r\min_ny(n)$ for all $y\in\R^{\mathcal C}$. As in the proof of Proposition~\ref{H1}, separation of a point from a compact convex set in $\R^{\mathcal C}$ gives (H).\end{proof}
+With Theorem~\ref{B} the static inequalities then hold also for spacetimes without any symmetry that are close to a strongly time-dependent symmetric one, as long as the family satisfies (D1) to (D3).
+
+\begin{remark} Saturation is not always by cancellation. For regions on one light cone in the vacuum of a conformal field theory inequalities can be saturated by different surfaces with the same total area \cite{GHH}. Then (H) fails, and Theorem~\ref{B} says nothing. This case is studied to first order in \cite{GHH,CFWX}.\end{remark}
+
+\section{Open points}
+The first case that is not covered is that of polar caps with two different axes in a spherically symmetric collapse in $D=4$. There strong subadditivity and monogamy hold, but the extremal surfaces are not invariant under a common group with one-dimensional quotient of the boundary. The inequalities for five and more parties are open in this case as far as we know, as they are for general regions in $D\ge4$. The two boundary steps for Theorem~\ref{B} and an explicit size of the allowed perturbation are also open.
+
+\section*{Program}
+There is one short program, in the folder \texttt{programs} of the repository
+\begin{center}\url{https://github.com/arhancanli/quantavane-symmetric-entropy-inequalities}.\end{center}
+It tests Lemma~\ref{tel} and Proposition~\ref{graph} in integer and rational arithmetic on random examples, with up to ten and up to six points. It also tests monogamy and the cyclic inequalities for five and seven parties \cite{BNOSSW} on random examples with up to twelve points. Three controls, which are wrong statements that the program has to reject, are included. The proofs do not depend on the program. No numerical computation of extremal surfaces was made.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the program, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{BD} H.-J.~Bandelt, A.~W.~M.~Dress, A canonical decomposition theory for metrics on a finite set, Adv.\ Math.\ 92 (1992) 47--105.
+\bibitem{BM} N.~Bao, M.~Mezei, On the entropy cone for large regions at late times, arXiv:1811.00019.
+\bibitem{BNOSSW} N.~Bao, S.~Nezami, H.~Ooguri, B.~Stoica, J.~Sully, M.~Walter, The holographic entropy cone, JHEP 09 (2015) 130, arXiv:1505.07839.
+\bibitem{C} A.~Canli, A graph model for the time-dependent holographic entropies of three-dimensional vacuum wormholes, preprint (2026), \url{https://github.com/arhancanli/quantavane-covariant-entropy-graphs}.
+\bibitem{Cag} R.~J.~Caginalp, Holographic entropy cone in AdS-Vaidya spacetimes, Phys.\ Rev.\ D 101 (2020) 026010, arXiv:1905.00544.
+\bibitem{CF} V.~Chepoi, B.~Fichet, A note on circular decomposable metrics, Geom.\ Dedicata 69 (1998) 237--240.
+\bibitem{CFT} G.~Christopher, M.~Farach, M.~Trick, The structure of circular decomposable metrics, in: Algorithms -- ESA '96, Lecture Notes in Comput.\ Sci.\ 1136 (1996) 486--500.
+\bibitem{CD} B.~Czech, X.~Dong, Holographic entropy cone with time dependence in two dimensions, JHEP 10 (2019) 177, arXiv:1905.03787.
+\bibitem{CFWX} B.~Czech, Y.~Feng, X.~Wu, M.~Xie, Holographic entropy inequalities pass the majorization test, SciPost Phys.\ 21 (2026) 048, arXiv:2601.09989.
+\bibitem{E} J.~Erdmenger, D.~Fern\'andez, M.~Flory, E.~Meg\'ias, A.-K.~Straub, P.~Witkowski, Time evolution of entanglement for holographic steady state formation, JHEP 10 (2017) 034, arXiv:1705.04696.
+\bibitem{GGHH1} B.~Grado-White, G.~Grimaldi, M.~Headrick, V.~E.~Hubeny, Testing holographic entropy inequalities in 2+1 dimensions, JHEP 01 (2025) 065, arXiv:2407.07165.
+\bibitem{GGHH2} B.~Grado-White, G.~Grimaldi, M.~Headrick, V.~E.~Hubeny, Minimax surfaces and the holographic entropy cone, JHEP 05 (2025) 104, arXiv:2502.09894.
+\bibitem{GW} C.~R.~Graham, E.~Witten, Conformal anomaly of submanifold observables in AdS/CFT correspondence, Nucl.\ Phys.\ B 546 (1999) 52--64, arXiv:hep-th/9901021.
+\bibitem{GH} G.~Grimaldi, M.~Headrick, Holographic entropy inequalities \& typical states, arXiv:2610.33905.
+\bibitem{GHH} G.~Grimaldi, M.~Headrick, V.~E.~Hubeny, A new characterization of the holographic entropy cone, SciPost Phys.\ 20 (2026) 122, arXiv:2508.21823.
+\bibitem{GHHS} G.~Grimaldi, M.~Headrick, V.~E.~Hubeny, P.~Shteyner, Real contraction maps and holographic entropy inequalities, arXiv:2612.19239.
+\bibitem{HHM} P.~Hayden, M.~Headrick, A.~Maloney, Holographic mutual information is monogamous, Phys.\ Rev.\ D 87 (2013) 046003, arXiv:1107.2940.
+\bibitem{HT} M.~Headrick, T.~Takayanagi, A holographic proof of the strong subadditivity of entanglement entropy, Phys.\ Rev.\ D 76 (2007) 106013, arXiv:0704.3719.
+\bibitem{HRT} V.~E.~Hubeny, M.~Rangamani, T.~Takayanagi, A covariant holographic entanglement entropy proposal, JHEP 07 (2007) 062, arXiv:0705.0016.
+\bibitem{MWW} D.~Marolf, A.~C.~Wall, Z.~Wang, Restricted maximin surfaces and HRT in generic black hole spacetimes, JHEP 05 (2019) 127, arXiv:1901.03879.
+\bibitem{RSS} D.~A.~Roberts, D.~Stanford, L.~Susskind, Localized shocks, JHEP 03 (2015) 051, arXiv:1409.8180.
+\bibitem{RW} M.~Rota, S.~J.~Weinberg, New constraints for holographic entropy from maximin: a no-go theorem, Phys.\ Rev.\ D 97 (2018) 086013, arXiv:1712.10004.
+\bibitem{RT} S.~Ryu, T.~Takayanagi, Holographic derivation of entanglement entropy from AdS/CFT, Phys.\ Rev.\ Lett.\ 96 (2006) 181602, arXiv:hep-th/0603001.
+\bibitem{SS} S.~H.~Shenker, D.~Stanford, Black holes and the butterfly effect, JHEP 03 (2014) 067, arXiv:1306.0622.
+\bibitem{Si} L.~Simon, Lectures on geometric measure theory, Proc.\ Centre Math.\ Anal.\ Austral.\ Nat.\ Univ.\ 3 (1983).
+\bibitem{W} A.~C.~Wall, Maximin surfaces, and the strong subadditivity of the covariant holographic entanglement entropy, Class.\ Quantum Grav.\ 31 (2014) 225007, arXiv:1211.3494.
+\bibitem{Z} B.~Zhao, Graph models for covariant holographic entropy I, arXiv:2602.04888.
+\end{thebibliography}
+\end{document}
