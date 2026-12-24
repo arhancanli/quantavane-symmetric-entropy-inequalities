@@ -1,13 +1,13 @@
 # Holographic entropy inequalities for time-dependent states with symmetric regions
 
-**Arhan Canli** (Quantavane). Preprint, version 1.1, 24 December 2026 (version 1.0: 23 December 2026): [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.2, 24 December 2026 (version 1.0: 23 December 2026): [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 **Parts of this were found first by Ansh Mishra and Aryan Senthilkumar.** Their public repository [anshM123/MAJOR](https://github.com/anshM123/MAJOR) has, since 28 November 2026: the graph and all static inequalities for concentric discs, annuli, bands and polar caps with rotational symmetry in four bulk dimensions, also with two boundaries; the same for strips in every dimension; and a theorem on small perturbations near a common time slice. We did not know their work when version 1.0 was written. Our proofs are separate.
 
 In a static holographic spacetime the entropy of a boundary region is the area of a minimal surface (Ryu and Takayanagi). These entropies obey infinitely many linear inequalities, for example strong subadditivity and the monogamy of mutual information. In a time-dependent spacetime the entropy is the area of an extremal surface (Hubeny, Rangamani and Takayanagi, HRT). Do the HRT entropies obey the same inequalities? In general this is open. This paper treats regions with a common symmetry, in any dimension.
 
 ## Whose tools these are
-- A. Wall ([arXiv:1211.3494](https://arxiv.org/abs/1211.3494)) proved strong subadditivity and monogamy for HRT entropies in every dimension. His theorems are the input here, with his assumption that stable maximin surfaces exist.
+- A. Wall ([arXiv:1211.3494](https://arxiv.org/abs/1211.3494)) proved strong subadditivity and monogamy for HRT entropies in every dimension. Those theorems are the input here, with Wall's assumption that stable maximin surfaces exist.
 - B. Czech and X. Dong ([arXiv:1905.03787](https://arxiv.org/abs/1905.03787)) proved, in three bulk dimensions and for simply connected bulks, all static inequalities that are provable by contraction maps. Theorem 1 is their method, applied to the quotient by a symmetry group.
 - N. Bao, S. Nezami, H. Ooguri, B. Stoica, J. Sully and M. Walter ([arXiv:1505.07839](https://arxiv.org/abs/1505.07839)): static entropies are minimum cuts of graphs.
 - B. Grado-White, G. Grimaldi, M. Headrick and V. Hubeny ([arXiv:2407.07165](https://arxiv.org/abs/2407.07165), [arXiv:2508.21823](https://arxiv.org/abs/2508.21823)): HRT surfaces with finite symmetries, and the remark that saturation by the same surfaces is robust.
@@ -16,6 +16,10 @@ In a static holographic spacetime the entropy of a boundary region is the area o
 - Theorem 1 for every compact connected symmetry group with a disc as quotient: bands and caps in five or more bulk dimensions, products of rotation groups, several ends on one axis.
 - A proof that every component of every extremal surface of a symmetric region has the symmetry, for all these groups (Lemma 2).
 - Proposition 9: near symmetric states with strong time dependence, where the surfaces lie on no common time slice, the hypothesis of Theorem 7 on saturation holds.
+
+## Changes in version 1.2
+
+Version 1.2 (24 December 2026): wording only; no statement, proof, number or program is changed.
 
 ## Changes in version 1.1
 Credit to Mishra and Senthilkumar on the first page, in the abstract, in the examples and in the section on perturbations. The sentences of version 1.0 that no earlier statement of Theorem 1 in four or more dimensions and no proof of a statement like Theorem 7 had been found are withdrawn. Theorems, proofs and the program are unchanged.
